@@ -38,3 +38,11 @@ class GetWeatherCubit extends Cubit<WeatherState> {
     }
   }
 }
+
+
+class WeatherCubit extends Cubit<WeatherState>{
+  WeatherCubit(): super(WeatherInitialState());
+
+  
+
+}
